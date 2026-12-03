@@ -1,6 +1,6 @@
 # Modul 117 – Netzwerke
 
-Zusammenfassungen, Übungen und Anleitungen von Gresa Hisa.
+Zusammenfassungen, Übungen und Anleitungen.
 
 ## Übersicht
 
@@ -10,6 +10,7 @@ Zusammenfassungen, Übungen und Anleitungen von Gresa Hisa.
 - [Netzwerk-Uebungen](#netzwerk-uebungen)
 - [Netzwerk-Simulation](#netzwerk-simulation)
 - [Pruefungsvorbereitung](#pruefungsvorbereitung)
+- [Hypervisoren und Software](#hypervisoren-und-software)
 
 ## IP-Adressierung
 
@@ -60,17 +61,15 @@ Zusammenfassungen, Übungen und Anleitungen von Gresa Hisa.
 |---|---|
 | Oracle VirtualBox | Typ-2-Hypervisor für die VMs |
 | VMware Workstation | Typ-2-Hypervisor für die VMs |
-| Windows 10 / 11 | Betriebssystem in den VMs |
-| Filius | Netzwerksimulation |
+| Windows 10 / 11 (Deutsch) | Betriebssystem in den VMs |
+| Filius 2.10.1 | Netzwerksimulation |
 | Cisco Packet Tracer | Netzwerksimulation |
 | PowerShell | Einrichtungsskript in Übung E |
-
-Die Anleitungen beziehen sich auf Windows 10, unter Windows 11 können Menüs anders heissen.
-
-**Verwendete Umgebung:** VMware Workstation und Oracle VirtualBox mit Windows 10 und Windows 11 (Deutsch), dazu Filius 2.10.1 und Cisco Packet Tracer.
 
 Die Anleitungen sind für Windows 10 geschrieben. Unter Windows 11 können Menüs anders heissen.
 
 Installationsdateien und ISO-Images sind nicht im Repo. Die Software gibt es bei den jeweiligen Herstellern.
 
-**Author: Gresa Hisa 
+---
+
+**Author:** Gresa Hisa
