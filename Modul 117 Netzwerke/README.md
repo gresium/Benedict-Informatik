@@ -66,15 +66,17 @@
 
 ## Hypervisoren und Software
 
-| Software | Wofür |
-|---|---|
-| Oracle VirtualBox | Typ-2-Hypervisor für die VMs |
-| VMware Workstation | Typ-2-Hypervisor für die VMs |
-| Windows 10 / 11 (Deutsch) | Betriebssystem in den VMs |
-| Filius 2.10.1 | Netzwerksimulation |
-| Cisco Packet Tracer | Netzwerksimulation |
-| PowerShell | Einrichtungsskript in Übung E |
+- **Hypervisoren:** Oracle VirtualBox · VMware Workstation
+- **Betriebssysteme:** Windows 10 · Windows 11 (Deutsch)
+- **Netzwerksimulation:** Filius 2.10.1 · Cisco Packet Tracer
+- **Skripte:** PowerShell (Übung E)
 
-Die Anleitungen sind für Windows 10 geschrieben. Unter Windows 11 können Menüs anders heissen.
+> Die Anleitungen sind für Windows 10 geschrieben. Unter Windows 11 können Menüs anders heissen.
+> Installationsdateien und ISO-Images sind nicht im Repo.
 
-Installationsdateien und ISO-Images sind nicht im Repo. Die Software gibt es bei den jeweiligen Herstellern.
+---
+
+<p align="center">
+  <b>Author</b><br>
+  Gresa Hisa
+</p>
