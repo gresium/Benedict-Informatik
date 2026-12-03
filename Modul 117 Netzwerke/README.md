@@ -1,6 +1,15 @@
-# Modul 117 – Netzwerke
+<h1 align="center">Modul 117 · Netzwerke</h1>
 
-Zusammenfassungen, Übungen und Anleitungen.
+<p align="center">
+  <img src="https://img.shields.io/badge/IPv4-1e293b?style=for-the-badge" alt="IPv4">
+  <img src="https://img.shields.io/badge/Windows%20Netzwerk-1e293b?style=for-the-badge" alt="Windows Netzwerk">
+  <img src="https://img.shields.io/badge/Filius-1e293b?style=for-the-badge" alt="Filius">
+  <img src="https://img.shields.io/badge/Packet%20Tracer-1e293b?style=for-the-badge" alt="Packet Tracer">
+</p>
+
+<p align="center">
+  Zusammenfassungen, Übungen und Anleitungen von <b>Gresa Hisa</b>
+</p>
 
 ## Übersicht
 
@@ -69,7 +78,3 @@ Zusammenfassungen, Übungen und Anleitungen.
 Die Anleitungen sind für Windows 10 geschrieben. Unter Windows 11 können Menüs anders heissen.
 
 Installationsdateien und ISO-Images sind nicht im Repo. Die Software gibt es bei den jeweiligen Herstellern.
-
----
-
-**Author:** Gresa Hisa
