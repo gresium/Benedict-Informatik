@@ -67,4 +67,10 @@ Zusammenfassungen, Übungen und Anleitungen von Gresa Hisa.
 
 Die Anleitungen beziehen sich auf Windows 10, unter Windows 11 können Menüs anders heissen.
 
-Installationsdateien und Windows-Images sind nicht im Repo.
+**Verwendete Umgebung:** VMware Workstation und Oracle VirtualBox mit Windows 10 und Windows 11 (Deutsch), dazu Filius 2.10.1 und Cisco Packet Tracer.
+
+Die Anleitungen sind für Windows 10 geschrieben. Unter Windows 11 können Menüs anders heissen.
+
+Installationsdateien und ISO-Images sind nicht im Repo. Die Software gibt es bei den jeweiligen Herstellern.
+
+**Author: Gresa Hisa 
