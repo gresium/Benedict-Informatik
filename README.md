@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="./Modul%20117%20Netwerken"><img src="https://img.shields.io/badge/117-Networking-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 117 Networking"></a>
+  <a href="./Modul%20117%20Netzwerke"><img src="https://img.shields.io/badge/117-Networking-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 117 Networking"></a>
   <a href="./Modul%20162%20Datenbanken"><img src="https://img.shields.io/badge/162-Databases-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 162 Databases"></a>
   <a href="./Modul%20187%20ICT-Betrieb"><img src="https://img.shields.io/badge/187-ICT%20Operations-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 187 ICT Operations"></a>
 </p>
