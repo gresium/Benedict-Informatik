@@ -116,5 +116,5 @@ uc.set_categories(Reference(ws, min_col=1, min_row=4, max_row=13))
 uc.legend = None; uc.width, uc.height = 16, 11
 ws.add_chart(uc, "D3")
 
-wb.save("/home/claude/kapitel-8/diagramme.xlsx")
+wb.save("diagramme.xlsx")
 print("saved")
