@@ -13,8 +13,8 @@
 
 <p align="center">
   <a href="./Modul%20260%20Office-Packete"><img src="https://img.shields.io/badge/260-Office%20Applications-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 260 Office Applications"></a>
-  <a href="./Modul%20316%20Programieren"><img src="https://img.shields.io/badge/316-Programming-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 316 Programming"></a>
-  <a href="./Modul%20319%20Elektrotechnik"><img src="https://img.shields.io/badge/319-Electrical%20Engineering-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 319 Electrical Engineering"></a>
+  <a href="./Modul%20316%20Elektrotechnik"><img src="https://img.shields.io/badge/316-Electrical%20Engineering-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 316 Electrical Engineering"></a>
+  <a href="./Modul%20319%20Programieren"><img src="https://img.shields.io/badge/319-Programming-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 319 Programming"></a>
 </p>
 
 <p align="center">
