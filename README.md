@@ -21,3 +21,10 @@
   <a href="./Modul%20431%20Auftr%C3%A4ge%20im%20Berufsfeld"><img src="https://img.shields.io/badge/431-Work%20Assignment-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 431 Work Assignment"></a>
   <a href="./Mathematik"><img src="https://img.shields.io/badge/Math-Mathematics-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Mathematics"></a>
 </p>
+
+---
+
+<p align="center">
+  Author<br>
+  <b>Gresa Hisa</b>
+</p>
