@@ -1,26 +1,24 @@
-<h1 align="center">Gresa Hisa</h1>
+# Benedict Informatik
 
+Coursework and project documentation from my Informatiker EFZ apprenticeship at Benedict Private School.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Benedict%20Private%20School-1e293b?style=for-the-badge" alt="Benedict Private School">
-</p>
+## ICT modules
 
-<p align="center">
-  <a href="./Modul%20117%20Netzwerke"><img src="https://img.shields.io/badge/117-Networking-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 117 Networking"></a>
-  <a href="./Modul%20162%20Datenbanken"><img src="https://img.shields.io/badge/162-Databases-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 162 Databases"></a>
-  <a href="./Modul%20187%20ICT-Betrieb"><img src="https://img.shields.io/badge/187-ICT%20Operations-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 187 ICT Operations"></a>
-</p>
+| Module | Folder |
+| :--- | :--- |
+| 117 | [Networking](./Modul%20117%20Netzwerke/) |
+| 162 | [Databases](./Modul%20162%20Datenbanken/) |
+| 187 | [ICT Operations](./Modul%20187%20ICT-Betrieb/) |
+| 260 | [Office Applications](./Modul%20260%20Office-Pakete/) |
+| 316 | [Electrical Engineering](./Modul%20316%20Elektrotechnik/) |
+| 319 | [Programming](./Modul%20319%20Programieren/) |
+| 431 | [Work Assignments](./Modul%20431%20Auftr%C3%A4ge%20im%20Berufsfeld/) |
 
-<p align="center">
-  <a href="./Modul%20260%20Office-Pakete"><img src="https://img.shields.io/badge/260-Office%20Applications-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 260 Office Applications"></a>
-  <a href="./Modul%20316%20Elektrotechnik"><img src="https://img.shields.io/badge/316-Electrical%20Engineering-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 316 Electrical Engineering"></a>
-  <a href="./Modul%20319%20Programieren"><img src="https://img.shields.io/badge/319-Programming-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 319 Programming"></a>
-</p>
+## Additional subjects
 
-<p align="center">
-  <a href="./Modul%20431%20Auftr%C3%A4ge%20im%20Berufsfeld"><img src="https://img.shields.io/badge/431-Work%20Assignment-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Modul 431 Work Assignment"></a>
-  <a href="./Mathematik"><img src="https://img.shields.io/badge/Math-Mathematics-60a5fa?style=for-the-badge&labelColor=1e293b" alt="Mathematics"></a>
-</p>
+- [English](./English/)
+- [General Education (ABU)](./Algemein-Bildung/)
+- [Mathematics](./Mathematik/)
 
 ---
 
