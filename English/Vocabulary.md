@@ -35,3 +35,11 @@ When learning a word, record its part of speech, a frequent combination and a se
 7. Example answer. He studies full-time and works part-time.
 
 </details>
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

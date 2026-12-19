@@ -75,3 +75,11 @@ void ausgeben(const int* werte, int anzahl) {
 | `05_Waehrungsmanager` | struct, Funktionen, Runden auf 0.05, Struktogramm |
 
 Kompilieren, Beispiel: `g++ -std=c++17 Caesar.cpp -o Caesar`
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

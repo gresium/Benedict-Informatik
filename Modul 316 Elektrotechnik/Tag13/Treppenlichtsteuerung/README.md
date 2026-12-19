@@ -39,3 +39,11 @@ Wichtig: Vor dem Test müssen S1, S2 und S3 alle FALSE sein, sonst gibt es keine
 ## Dateien
 - `Treppenlichtsteuerung.pro`: CODESYS-Projekt (Programm und Visu)
 - `Treppenlichtsteuerung_PLC_PRG.st`: Dieselbe Logik als lesbarer Text
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

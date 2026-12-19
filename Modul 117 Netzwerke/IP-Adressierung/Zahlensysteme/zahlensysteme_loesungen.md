@@ -78,3 +78,11 @@ Von der Zahl wird immer die grösste passende Zweierpotenz abgezogen. Die Stelle
 | dezimal – binär c) | 149 | 10010101 |
 | dezimal – binär d) | 246 | 11110110 |
 | dezimal – binär e) | 811 | 1100101011 |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

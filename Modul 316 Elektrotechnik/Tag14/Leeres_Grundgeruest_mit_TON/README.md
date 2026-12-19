@@ -16,3 +16,11 @@ Leeres Startprojekt. Das Programm `PLC_PRG` hat nur die Variablendeklaration, ab
 ## Dateien
 - `Leeres_Grundgeruest_mit_TON.pro`: CODESYS-Projekt
 - `Leeres_Grundgeruest_mit_TON_PLC_PRG.st`: Deklaration als Text
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

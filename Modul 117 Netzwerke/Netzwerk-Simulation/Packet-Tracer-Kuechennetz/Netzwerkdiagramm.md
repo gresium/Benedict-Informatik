@@ -45,3 +45,11 @@ Siehe `Netzwerkdiagramm.png`.
 **Legende:**
 - durchgezogene Linie = Straight-through-Kabel (Endgerät ↔ Switch, Switch ↔ Router)
 - gestrichelte Linie = Crossover-Kabel (Switch ↔ Switch)
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

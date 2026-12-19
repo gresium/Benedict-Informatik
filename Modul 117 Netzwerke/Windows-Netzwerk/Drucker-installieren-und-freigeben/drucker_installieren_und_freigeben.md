@@ -85,3 +85,11 @@ Add-Printer -ConnectionName "\\z131_pc1\z131_OKI_Laser1"
 | 6 | makel druckt | anderer PC | Dokument drucken | Seite wird gedruckt | [ ] |
 | 7 | alkup verwaltet | Warteschlange | Auftrag von makel abbrechen | erfolgreich | [ ] |
 | 8 | makel verwaltet nicht | Warteschlange | Auftrag von alkup abbrechen | «Zugriff verweigert» | [ ] |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

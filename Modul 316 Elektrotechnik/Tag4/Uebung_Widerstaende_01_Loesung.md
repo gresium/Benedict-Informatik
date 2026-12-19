@@ -10,3 +10,11 @@
 **b) Parallelschaltung**
 - Zwei 15-Ω-Widerstände: 1/R = 1/15 + 1/15 → R = **7,5 Ω**
 - Drei 15-Ω-Widerstände: 1/R = 3 × 1/15 → R = **5 Ω**
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -26,3 +26,11 @@
 | Wie nennt man die IP-Adresse 127.0.0.1? | localhost (Loopback) |
 
 Bei der Broadcast-Adresse sind alle Bits des Hostanteils 1. Bei der Netzadresse sind alle Bits des Hostanteils 0. Darum gehört zum B-Klassen-Netz 181.21.0.0 die Broadcast-Adresse 181.21.255.255.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

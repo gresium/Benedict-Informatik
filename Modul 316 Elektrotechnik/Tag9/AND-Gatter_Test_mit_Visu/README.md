@@ -33,3 +33,11 @@ Die Ausgänge G1 bis G3 sind teilweise auch ihre eigenen Eingänge (Selbstrückf
 ## Dateien
 - `AND-Gatter_Test_mit_Visu.pro`: CODESYS-Projekt (Programm und Visu)
 - `AND-Gatter_Test_mit_Visu_PLC_PRG.st`: Dieselbe Logik als lesbarer Text
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

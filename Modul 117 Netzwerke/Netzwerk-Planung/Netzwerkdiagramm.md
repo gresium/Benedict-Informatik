@@ -15,3 +15,11 @@ Die Topologie ist sternförmig. Der Switch verbindet die fünf PCs, zwei Drucker
 Jeder Raum hat drei PCs, einen Drucker und einen Switch. Die beiden Raumswitches sind am zentralen Switch angeschlossen, der auch mit dem Router verbunden ist. Die Gerätenamen enthalten Raumkennung und laufende Nummer. Die Übung verwendet ein eigenes Labornetz.
 
 [Bearbeitbare draw.io-Datei](Uebung-Netzdiagramm-1.drawio)
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -74,3 +74,11 @@ Ergebnis für Auftrag 315: 1256.325 × 5.20 = **6'532.89**.
 4. **Kontrollieren**: Im Beziehungsfenster sollte das DSD aus Teil 1 sichtbar sein.
 
 Alternativ kannst du die SQL-Ansicht nutzen (Erstellen → Abfrageentwurf → SQL-Ansicht) und `huber-access.sql` einfügen. Dieses Skript ist in Access nicht getestet. Bei Fehlermeldungen die Tabellen im Entwurf anlegen.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

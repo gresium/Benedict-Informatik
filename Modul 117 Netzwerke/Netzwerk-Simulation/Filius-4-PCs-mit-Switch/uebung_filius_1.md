@@ -40,3 +40,11 @@ Auf allen Rechnern ist im Simulationsmodus die Befehlszeile installiert.
 | Verbindung PC3 – PC4 | PC3 | ping 175.20.10.4 | Antworten kommen zurück | [ ] |
 
 Die Spalte «Resultat» wird nach dem Test in Filius abgehakt.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

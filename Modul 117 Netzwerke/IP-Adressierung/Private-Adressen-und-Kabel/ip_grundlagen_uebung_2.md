@@ -51,3 +51,11 @@ Richtig:
 - Twisted-Pair-Kabel haben 8 Kupferleiter.
 
 Falsch: «unempfindlich gegenüber elektromagnetischen Feldern». Das hängt von der Schirmung ab.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

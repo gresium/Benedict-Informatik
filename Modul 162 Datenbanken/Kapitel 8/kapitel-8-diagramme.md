@@ -79,3 +79,11 @@ Blatt „6 Umsatz“. Die Daten stammen aus der Access-Abfrage „Abfrage6“. B
 1. Warum wirkt ein Kreisdiagramm mit 3 × 88 Sitzen irreführend, wenn das Parlament nur 200 Sitze hat?
 2. Erstelle ein gestapeltes Säulendiagramm mit prozentualen Anteilen statt absoluten Zahlen.
 3. Wie würdest du die Säulenachse beim Warenhaus-Diagramm beschriften, damit die Aussage klar ist?
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -37,3 +37,11 @@ Kennwörter stehen absichtlich nicht in dieser Datei.
 | Zugriff Administrator | Anmeldung als admin1 | `C:\Freigabe` öffnen, Datei anlegen | Datei kann angelegt werden | [ ] |
 | Zugriff Standardbenutzer | Anmeldung als user1 | `C:\Freigabe` öffnen, Datei anlegen | entspricht den vergebenen Rechten | [ ] |
 | Zugriff übers Netz | anderer PC im Netz | `\\211.25.13.51\Freigabe` öffnen | Ordner öffnet sich nach Anmeldung | [ ] |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

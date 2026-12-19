@@ -107,3 +107,11 @@ Die Lösungen unten sind gegen die Access-Daten geprüft. Alle Zahlen stimmen mi
 1. Schreibe eine Abfrage, die alle Kunden aus Bern ausgibt, sortiert nach Nachname.
 2. Berechne mit `GROUP BY` die Anzahl Bestellungen pro Kunde und zeige nur Kunden mit mehr als 5 Bestellungen.
 3. Warum liefert `COUNT(*)` bei der Frage nach den meistbestellten Artikeln ein anderes Ergebnis als `SUM(Anzahl)`?
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

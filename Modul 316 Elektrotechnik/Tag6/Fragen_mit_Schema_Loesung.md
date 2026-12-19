@@ -9,3 +9,11 @@
 5. **a (0 V)**: Der Schalter ist offen, es fliesst kein Strom, am Widerstand fällt also keine Spannung ab.
 
 Hinweis: Die Zuordnung Tag 4 / Tag 6 ist nicht sicher, bitte gegen das Blatt prüfen.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

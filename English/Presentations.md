@@ -12,3 +12,11 @@ Use this ten-minute outline to practise a talk on Shakespeare, Hamnet and Hamlet
 | 1 minute | Summarise what the historical record and the works each contribute. |
 
 Useful transitions include *The historical record shows…*, *One possible reading is…* and *The film imagines…*. When rehearsing, listen for clear word stress, pauses between sections and a pace that gives the audience time to follow. If presenting in a pair, give each person a complete section and practise the handover.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

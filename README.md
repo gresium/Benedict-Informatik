@@ -22,11 +22,11 @@
 <p align="center">
   <a href="./Algemein-Bildung"><img src="https://img.shields.io/badge/ABU-General%20Education-60a5fa?style=for-the-badge&labelColor=1e293b" alt="ABU General Education"></a>
   <a href="./English"><img src="https://img.shields.io/badge/EN-English-60a5fa?style=for-the-badge&labelColor=1e293b" alt="English"></a>
-</p>
 
 ---
 
-<p align="center">
-  Author<br>
-  <b>Gresa Hisa</b>
-</p>
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

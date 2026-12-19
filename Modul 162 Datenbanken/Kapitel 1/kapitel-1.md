@@ -86,3 +86,11 @@ Das vollständige Skript liegt in `adressen.sql`.
 1. Erstelle eine Abfrage, die alle Personen mit einem Lohn über 5000 Franken ausgibt.
 2. Zähle, wie viele Personen in jedem Ort wohnen (`GROUP BY ort`).
 3. Überlege: Welche Daten in der Tabelle wiederholen sich? Wo würdest du eine zweite Tabelle anlegen?
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

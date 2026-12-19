@@ -41,3 +41,11 @@ Beim Router ist das Kästchen **«automatisches Routing»** aktiviert.
 | Verbindung PC12 – PC1 (über Router) | PC12 | ping 195.30.10.11 | Antworten kommen zurück | [ ] |
 
 Die Spalte «Resultat» wird nach dem Test in Filius abgehakt.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

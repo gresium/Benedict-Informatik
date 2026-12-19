@@ -78,5 +78,11 @@
 
 <p align="center">
   <b>Author</b><br>
-  Gresa Hisa
-</p>
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

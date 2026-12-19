@@ -233,3 +233,11 @@ INNER JOIN auftrag AS a ON a.ku_nr = k.ku_nr;
 
 - Die SQL-Beispiele sind für SQLite getestet. Die Access-Varianten (Autowert, `[Name]`, `#Datum#`, `*` und `?`) sind nicht getestet, weil Access hier nicht verfügbar ist.
 - Die Inhalte stammen aus dem Modulskript Modul 162 (Daten analysieren und modellieren). Die Kapitelnummer 10 ist eine Vorgabe, die bei Bedarf angepasst werden kann.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

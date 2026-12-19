@@ -31,4 +31,10 @@
 - Gefährlich ist der **Strom durch den Körper**: Ab etwa 10 mA kann man nicht mehr loslassen – darum schaltet ein FI spätestens bei 30 mA ab.
 - Bei einem Stromschlag: **nie direkt anfassen**, Strom abschalten, **144** anrufen, und die Person muss immer zum Arzt.
 
-<p align="center"><sub>Gresa Hisa · Elektrotechnik · Tag 2</sub></p>
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

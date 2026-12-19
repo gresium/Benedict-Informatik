@@ -18,3 +18,11 @@ Das Büro erhält das private IPv4-Netz **192.168.10.0/24** mit der Maske **255.
 Gerätenamen bestehen aus Typ, bei Bedarf Standort oder Funktion und einer zweistelligen Nummer. Dabei steht `PC` für Arbeitsplatz-PCs, `DR` für Drucker, `FS` für Fileserver, `SW` für Switches und `RTR` für Router.
 
 Für weitere Geräte reserviere ich **.11–.19** für Server, **.55–.79** für PCs und **.102–.119** für Drucker. Die WAN-Konfiguration richtet sich nach dem Internetanbieter.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

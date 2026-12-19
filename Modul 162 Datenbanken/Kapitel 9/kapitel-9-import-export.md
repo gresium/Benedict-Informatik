@@ -116,3 +116,11 @@ Abfragen 1 bis 4 nach Excel (eine Datei je Abfrage). Abfragen 5 bis 7 als Textda
 1. Warum wird bei 3.2 nach `Kunden-Nummer` und nicht nach `Name` gruppiert?
 2. Wie würdest du den Verkaufswert bei Aufgabe 3 berechnen, wenn er Menge × Preis sein soll?
 3. Welche Angabe bräuchte man zusätzlich, um in Aufgabe 3.3 den Gewinn zu berechnen?
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

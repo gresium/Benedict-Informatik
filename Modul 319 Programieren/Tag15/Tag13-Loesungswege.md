@@ -12,3 +12,11 @@
 | Makro | Klammer bei einem Ausdrucksmakro Parameter und Gesamtausdruck. Eine normale oder constexpr-Funktion vermeidet unbeabsichtigte Mehrfachauswertung. |
 | Dateiname als Parameter | Prüfe argc vor Zugriff auf argv[1], öffne die Datei mit ifstream und prüfe den Stream vor dem Lesen. |
 | Währungsumrechnung | Prüfe zuerst Betrag, Währung und Wechselkurs. Multipliziere oder dividiere gemäss der Richtung des angegebenen Kurses. |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

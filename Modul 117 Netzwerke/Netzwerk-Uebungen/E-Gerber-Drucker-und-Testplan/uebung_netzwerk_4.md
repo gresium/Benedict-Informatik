@@ -126,3 +126,11 @@ Jede Person testet auf ihrem PC alle Zeilen. In der Spalte «Resultat» steht di
 | 21 | makel druckt | Netzwerkdrucker | Dokument drucken | wird gedruckt | [ ] |
 | 22 | alkup verwaltet | Netzwerkdrucker | Warteschlange anhalten, Auftrag von makel abbrechen | erfolgreich | [ ] |
 | 23 | makel verwaltet nicht | Netzwerkdrucker | Auftrag von alkup abbrechen | «Zugriff verweigert» | [ ] |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

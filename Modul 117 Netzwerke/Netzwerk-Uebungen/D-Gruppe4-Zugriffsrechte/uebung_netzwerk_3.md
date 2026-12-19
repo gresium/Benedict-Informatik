@@ -92,3 +92,10 @@ Jeder PC verbindet die 3 Freigaben der anderen PCs als Netzlaufwerk:
 - Netzlaufwerke: Freigaben der anderen drei PCs
 - Drucker: OKI B412 (PCL6) auf 213.54.10.101
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

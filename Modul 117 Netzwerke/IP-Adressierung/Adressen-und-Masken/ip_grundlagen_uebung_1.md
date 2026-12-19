@@ -82,3 +82,11 @@ Welche Aussagen stimmen für 127.0.0.1?
 
 **Falsch:**
 - Ohne IP-Adresse kann man keine Webseite aufrufen.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

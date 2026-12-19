@@ -14,3 +14,11 @@ Die Tests werden nach dem Aufbau mit den jeweiligen Benutzerkonten durchgeführt
 | 8 | Abrechnungen mit allen fünf Konten öffnen und eine Testdatei ändern | Silvia und Monika können schreiben; die übrigen drei Konten erhalten keinen Zugriff | Offen |
 | 9 | Mit jedem Konto den eigenen und fremde persönliche Ordner öffnen | Eigener Ordner beschreibbar; fremde persönliche Ordner gesperrt | Offen |
 | 10 | Eine gesicherte Testdatei an einen separaten Ort wiederherstellen | Datei lässt sich öffnen und entspricht dem gesicherten Inhalt | Offen |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

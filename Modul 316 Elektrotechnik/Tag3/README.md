@@ -37,4 +37,10 @@
 - **Li-Ion** mag keine Hitze und lebt am längsten zwischen 20 und 80 %. Batterien und Akkus nimmt jede Verkaufsstelle gratis zurück.
 - Mit dem **Multimeter** misst man Spannung parallel und Strom in Serie.
 
-<p align="center"><sub>Gresa Hisa · Elektrotechnik · Tag 3</sub></p>
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

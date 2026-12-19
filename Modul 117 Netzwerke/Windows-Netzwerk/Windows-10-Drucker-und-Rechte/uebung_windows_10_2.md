@@ -28,3 +28,11 @@
 5. Ordner `Vorlagen` erstellen und freigeben: `wfurter` Vollzugriff, `ejovic` nur Lesen.
 6. Drucker hinzufügen: Lokaler Drucker mit neuem Standard-TCP/IP-Port 145.20.50.11, Hersteller Lexmark, beliebiges Modell. Drucker freigeben.
 7. Unter Druckereigenschaften → Sicherheit: `wfurter` und `ejovic` die Rechte «Drucken» und «Drucker verwalten» geben.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -48,3 +48,11 @@ Falsch: «ist abhörsicher» und «darf bis 150 Meter lang sein» (maximal 100 M
 
 ## Frage 8
 Boutiquen in Zürich, Uster und Horgen plus Lager in Wallisellen: **Metropolitan Area Network (MAN)**, weil alle Standorte im selben Ballungsraum (Raum Zürich) liegen.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

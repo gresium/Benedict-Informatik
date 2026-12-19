@@ -36,3 +36,11 @@ K1 ─┘ (negiert)             └──► T2 (TON, 0.5 s) ──► K1
 ## Dateien
 - `Blinklicht_mit_zwei_TON-Timern.pro`: CODESYS-Projekt (Programm und Visu)
 - `Blinklicht_mit_zwei_TON-Timern_PLC_PRG.st`: Dieselbe Logik als lesbarer Text
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

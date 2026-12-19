@@ -35,3 +35,11 @@ Classify each statement as **documented fact**, **literary interpretation** or *
 3. Fictional adaptation.
 
 </details>
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

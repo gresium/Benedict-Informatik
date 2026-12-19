@@ -214,3 +214,11 @@ Ein Twisted-Pair-Kabelsegment (Kupfer) darf laut Standard maximal **100 Meter** 
 - 127.0.0.1 = localhost (eigenes Gerät), 169.254.x.x = APIPA (Selbstvergabe ohne DHCP).
 - Die **Stern-Topologie** mit zentralem Switch ist heute Standard in LANs, weil ein Kabelausfall nur ein Gerät betrifft.
 - Twisted-Pair-Kabel: max. 100 m, RJ-45-Stecker, Schirmung (U/S/F-TP) schützt vor Störungen.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

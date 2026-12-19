@@ -161,3 +161,11 @@ Die Lösung ändert gegenüber der Aufgabenstellung drei Dinge: `Zahlungsbetrag`
 1. Warum sollte die Telefonnummer als Text und nicht als Zahl gespeichert werden?
 2. Welcher Typ passt für eine Menge wie 0.75 Liter? Begründe deine Wahl.
 3. Vergleiche die Vorlage „Mitgliederverwaltung“ mit der Lösung. Welche Änderungen sind sinnvoll, welche nicht?
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

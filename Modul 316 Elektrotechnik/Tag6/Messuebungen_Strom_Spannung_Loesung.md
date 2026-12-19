@@ -45,3 +45,11 @@ Formel: R_V = (U_B − U_LED) / I_LED
 **c)** (6 V Quelle)
 - Glühlampe (3 V / 50 mA): (6 V − 3 V) / 0,05 A = **60 Ω**
 - Gelbe LED (1,9 V / 5 mA): (6 V − 1,9 V) / 0,005 A = **820 Ω**
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

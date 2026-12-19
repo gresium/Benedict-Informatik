@@ -16,3 +16,11 @@ Die fünf Arbeitsplätze, beide Drucker und der Fileserver werden per Ethernet a
 **Aufbau:** Router-LAN an Port 1, Fileserver an Port 2, PCs an Ports 3–7 und Drucker an Ports 8–9. Den Router-WAN-Port mit dem Anbieteranschluss verbinden. Bei fester Gebäudeverkabelung kommen je nach Anzahl der Dosen die passenden Patchkabel hinzu.
 
 [Netzwerkdiagramm](Netzwerkdiagramm.md)
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

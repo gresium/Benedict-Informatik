@@ -100,3 +100,11 @@ Bei Kuntz (3 Kinder, Zulage 540) ergibt die falsche Formel 5'474.21, richtig ist
 1. Welche Abteilung hat die höchste durchschnittliche Gehaltssumme pro Person?
 2. Zähle, wie viele Mitarbeitende pro Familienstand in jeder Abteilung sind (`GROUP BY abt, famstand`).
 3. Wie verändert sich die Gesamtsumme, wenn man nur Mitarbeitende mit mindestens einem Kind berücksichtigt (`HAVING` oder `WHERE`)?
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

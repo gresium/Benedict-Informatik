@@ -55,3 +55,11 @@ Die freigegebenen Ordner werden auf den anderen PCs als Netzlaufwerk verbunden:
 ## Drucker
 
 Jeder PC richtet den Drucker als **lokalen Drucker** über einen neuen Standard-TCP/IP-Port mit der Adresse 192.168.103.244 ein. Treiber: OKI B432 (PCL6), installiert aus `OKW3X055107_90385.exe`. Druckername: OKI432_SW_Z102.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

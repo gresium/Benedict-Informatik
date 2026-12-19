@@ -44,3 +44,11 @@ Auf jedem PC wird ein neuer Ordner erstellt und freigegeben. Name und Rechte sin
 3. Benutzer `user1` (Standard) und `admin1` (Administrator) anlegen.
 4. Ordner erstellen, freigeben und die Rechte setzen.
 5. Von einem anderen PC aus die Freigabe über `\\ICT1-0X\AustauschX` testen.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -12,3 +12,11 @@ Alle Befehle mit **Windows + R** (Fenster «Ausführen») eingeben und mit Enter
 | `ncpa.cpl` | Netzwerkverbindungen | IP-Adresse |
 | `ms-settings:network-ethernet` | Einstellungen Ethernet | Netzwerkprofil |
 | `netplwiz` | Benutzerkonten | Benutzer anlegen |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>
