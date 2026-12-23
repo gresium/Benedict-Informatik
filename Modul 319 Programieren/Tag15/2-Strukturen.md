@@ -12,6 +12,6 @@ Ein `struct` bündelt Daten, die zusammengehören. Bei `struct` sind Mitglieder 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

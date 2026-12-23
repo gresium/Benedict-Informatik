@@ -38,6 +38,6 @@ Die Ausgänge G1 bis G3 sind teilweise auch ihre eigenen Eingänge (Selbstrückf
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

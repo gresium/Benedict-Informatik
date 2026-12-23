@@ -219,6 +219,6 @@ Ein Twisted-Pair-Kabelsegment (Kupfer) darf laut Standard maximal **100 Meter** 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

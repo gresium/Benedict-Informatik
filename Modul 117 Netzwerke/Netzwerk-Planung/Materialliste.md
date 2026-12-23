@@ -21,6 +21,6 @@ Die fünf Arbeitsplätze, beide Drucker und der Fileserver werden per Ethernet a
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

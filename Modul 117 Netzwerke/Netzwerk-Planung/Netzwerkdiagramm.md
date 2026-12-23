@@ -20,6 +20,6 @@ Jeder Raum hat drei PCs, einen Drucker und einen Switch. Die beiden Raumswitches
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

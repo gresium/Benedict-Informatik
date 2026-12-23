@@ -19,6 +19,6 @@ Die Tests werden nach dem Aufbau mit den jeweiligen Benutzerkonten durchgeführt
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

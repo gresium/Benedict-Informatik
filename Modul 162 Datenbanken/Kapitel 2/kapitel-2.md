@@ -105,6 +105,6 @@ Bei Kuntz (3 Kinder, Zulage 540) ergibt die falsche Formel 5'474.21, richtig ist
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

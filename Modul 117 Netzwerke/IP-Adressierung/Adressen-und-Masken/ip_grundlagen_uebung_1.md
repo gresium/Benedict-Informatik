@@ -87,6 +87,6 @@ Welche Aussagen stimmen für 127.0.0.1?
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

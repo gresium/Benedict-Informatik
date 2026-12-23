@@ -17,6 +17,6 @@ Alle Befehle mit **Windows + R** (Fenster «Ausführen») eingeben und mit Enter
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

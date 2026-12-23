@@ -49,6 +49,6 @@ Auf jedem PC wird ein neuer Ordner erstellt und freigegeben. Name und Rechte sin
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

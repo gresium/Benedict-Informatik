@@ -56,6 +56,6 @@ Falsch: «unempfindlich gegenüber elektromagnetischen Feldern». Das hängt von
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

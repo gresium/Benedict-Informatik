@@ -112,6 +112,6 @@ Die Lösungen unten sind gegen die Access-Daten geprüft. Alle Zahlen stimmen mi
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

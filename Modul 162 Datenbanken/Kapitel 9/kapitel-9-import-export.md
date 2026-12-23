@@ -121,6 +121,6 @@ Abfragen 1 bis 4 nach Excel (eine Datei je Abfrage). Abfragen 5 bis 7 als Textda
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

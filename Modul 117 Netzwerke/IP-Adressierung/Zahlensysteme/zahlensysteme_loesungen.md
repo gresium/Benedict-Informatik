@@ -83,6 +83,6 @@ Von der Zahl wird immer die grösste passende Zweierpotenz abgezogen. Die Stelle
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

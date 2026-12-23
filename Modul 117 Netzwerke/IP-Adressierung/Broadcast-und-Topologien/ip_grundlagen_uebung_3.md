@@ -53,6 +53,6 @@ Boutiquen in Zürich, Uster und Horgen plus Lager in Wallisellen: **Metropolitan
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

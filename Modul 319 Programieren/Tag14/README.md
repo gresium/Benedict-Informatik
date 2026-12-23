@@ -80,6 +80,6 @@ Kompilieren, Beispiel: `g++ -std=c++17 Caesar.cpp -o Caesar`
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

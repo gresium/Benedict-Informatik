@@ -21,6 +21,6 @@ Leeres Startprojekt. Das Programm `PLC_PRG` hat nur die Variablendeklaration, ab
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

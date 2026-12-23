@@ -40,6 +40,6 @@ Classify each statement as **documented fact**, **literary interpretation** or *
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

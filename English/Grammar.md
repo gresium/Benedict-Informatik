@@ -66,6 +66,6 @@ The passive uses a form of *be* and a past participle. With a state verb such as
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

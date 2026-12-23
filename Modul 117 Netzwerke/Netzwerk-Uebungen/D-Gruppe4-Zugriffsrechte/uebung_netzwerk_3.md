@@ -96,6 +96,6 @@ Jeder PC verbindet die 3 Freigaben der anderen PCs als Netzlaufwerk:
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

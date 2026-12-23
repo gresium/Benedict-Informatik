@@ -17,6 +17,6 @@ Ich vergebe die Rechte für gemeinsame Ordner über Gruppen und setze sie auf de
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

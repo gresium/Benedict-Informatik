@@ -238,6 +238,6 @@ INNER JOIN auftrag AS a ON a.ku_nr = k.ku_nr;
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

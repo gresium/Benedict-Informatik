@@ -41,6 +41,6 @@ K1 ─┘ (negiert)             └──► T2 (TON, 0.5 s) ──► K1
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

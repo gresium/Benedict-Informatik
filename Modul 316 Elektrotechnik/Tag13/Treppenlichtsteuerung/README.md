@@ -44,6 +44,6 @@ Wichtig: Vor dem Test müssen S1, S2 und S3 alle FALSE sein, sonst gibt es keine
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

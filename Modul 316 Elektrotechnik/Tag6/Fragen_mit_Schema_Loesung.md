@@ -14,6 +14,6 @@ Hinweis: Die Zuordnung Tag 4 / Tag 6 ist nicht sicher, bitte gegen das Blatt pr√
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

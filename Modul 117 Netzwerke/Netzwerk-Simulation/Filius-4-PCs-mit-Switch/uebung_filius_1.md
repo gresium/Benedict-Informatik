@@ -45,6 +45,6 @@ Die Spalte «Resultat» wird nach dem Test in Filius abgehakt.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

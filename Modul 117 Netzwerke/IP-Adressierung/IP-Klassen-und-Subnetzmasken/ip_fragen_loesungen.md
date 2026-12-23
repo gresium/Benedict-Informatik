@@ -31,6 +31,6 @@ Bei der Broadcast-Adresse sind alle Bits des Hostanteils 1. Bei der Netzadresse 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

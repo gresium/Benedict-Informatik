@@ -84,6 +84,6 @@ Blatt „6 Umsatz“. Die Daten stammen aus der Access-Abfrage „Abfrage6“. B
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

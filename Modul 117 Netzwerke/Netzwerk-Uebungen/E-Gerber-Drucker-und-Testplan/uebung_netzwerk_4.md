@@ -131,6 +131,6 @@ Jede Person testet auf ihrem PC alle Zeilen. In der Spalte «Resultat» steht di
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

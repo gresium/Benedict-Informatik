@@ -50,6 +50,6 @@ Siehe `Netzwerkdiagramm.png`.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

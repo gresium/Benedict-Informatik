@@ -23,6 +23,6 @@ Für weitere Geräte reserviere ich **.11–.19** für Server, **.55–.79** fü
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -90,6 +90,6 @@ Add-Printer -ConnectionName "\\z131_pc1\z131_OKI_Laser1"
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -79,6 +79,6 @@ Alternativ kannst du die SQL-Ansicht nutzen (Erstellen → Abfrageentwurf → SQ
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

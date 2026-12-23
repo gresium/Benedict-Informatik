@@ -50,6 +50,6 @@ Formel: R_V = (U_B − U_LED) / I_LED
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

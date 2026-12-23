@@ -40,6 +40,6 @@ When learning a word, record its part of speech, a frequent combination and a se
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

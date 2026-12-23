@@ -17,6 +17,6 @@ Useful transitions include *The historical record shows…*, *One possible readi
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

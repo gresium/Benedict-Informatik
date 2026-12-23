@@ -166,6 +166,6 @@ Die Lösung ändert gegenüber der Aufgabenstellung drei Dinge: `Zahlungsbetrag`
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

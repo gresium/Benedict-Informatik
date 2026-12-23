@@ -60,6 +60,6 @@ Jeder PC richtet den Drucker als **lokalen Drucker** über einen neuen Standard-
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>
